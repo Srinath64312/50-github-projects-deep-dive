@@ -7,7 +7,7 @@
     "advanced": 20
   },
   "projects": [
-    {"day": 1, "tier": "basic", "name": "jamiebuilds/the-super-tiny-compiler", "language": "JavaScript", "url": "https://github.com/jamiebuilds/the-super-tiny-compiler", "summary": "Possibly the smallest compiler ever — tokenizer, parser, transformer, and code generator in one file.", "status": "done", "completed_at": "2026-12-20", "project_dir": "basic/day-01-the-super-tiny-compiler"},
+    {"day": 1, "tier": "basic", "name": "jamiebuilds/the-super-tiny-compiler", "language": "JavaScript", "url": "https://github.com/jamiebuilds/the-super-tiny-compiler", "summary": "Possibly the smallest compiler ever — tokenizer, parser, transformer, and code generator in one file.", "status": "done", "completed_at": "2026-12-20", "repo_url": "https://github.com/Srinath64312/day-01-the-super-tiny-compiler"},
     {"day": 2, "tier": "basic", "name": "pomber/didact", "language": "JavaScript", "url": "https://github.com/pomber/didact", "summary": "A DIY guide to build your own React (Fiber architecture, reconciliation, hooks).", "status": "pending"},
     {"day": 3, "tier": "basic", "name": "msiemens/tinydb", "language": "Python", "url": "https://github.com/msiemens/tinydb", "summary": "Lightweight document-oriented database in pure Python with clean storage/query abstractions.", "status": "pending"},
     {"day": 4, "tier": "basic", "name": "jaymody/picoGPT", "language": "Python", "url": "https://github.com/jaymody/picoGPT", "summary": "Minimal implementation of GPT-2 in NumPy.", "status": "pending"},

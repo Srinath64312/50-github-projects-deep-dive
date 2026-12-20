@@ -14,7 +14,7 @@ Every day at **9:00 AM IST**, the next `pending` project is analyzed (architectu
 ## Basic (Days 1–10)
 | Day | Repository | Language | Focus | Status |
 |---:|---|---|---|---|
-| 1 | [jamiebuilds/the-super-tiny-compiler](https://github.com/jamiebuilds/the-super-tiny-compiler) | JavaScript | Tokenizer, parser, AST, codegen | [✅ Done](./basic/day-01-the-super-tiny-compiler/) |
+| 1 | [jamiebuilds/the-super-tiny-compiler](https://github.com/jamiebuilds/the-super-tiny-compiler) | JavaScript | Tokenizer, parser, AST, codegen | [✅ Done](https://github.com/Srinath64312/day-01-the-super-tiny-compiler) |
 | 2 | [pomber/didact](https://github.com/pomber/didact) | JavaScript | DIY React Fiber & hooks | ⏳ Pending |
 | 3 | [msiemens/tinydb](https://github.com/msiemens/tinydb) | Python | Pure Python document DB | ⏳ Pending |
 | 4 | [jaymody/picoGPT](https://github.com/jaymody/picoGPT) | Python | Minimal GPT-2 in NumPy | ⏳ Pending |
