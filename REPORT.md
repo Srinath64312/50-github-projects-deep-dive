@@ -14,3 +14,15 @@ Cumulative log of all generated project folders, files, and verification runs fo
 - **Verification:**
   - `node compiler.js` → `Output: add(2, subtract(4, 2));`
   - `node test.js` → `All Day 01 compiler tests passed!`
+
+---
+
+## Day 02 — `pomber/didact` (2026-12-21)
+- **Tier:** Basic
+- **GitHub Repo:** [`Srinath64312/day-02-didact`](https://github.com/Srinath64312/day-02-didact)
+- **Generated Files:**
+  - `didact.js` — Clean, runnable React Fiber, reconciliation (`PLACEMENT`/`UPDATE`/`DELETION`), atomic commit phase, and `useState` implementation.
+  - `test.js` — Node.js test suite using `MockNode` DOM verifying VDOM creation, `useState` in-place DOM updates, and node deletion.
+  - `README.md` — Architecture overview, Mermaid Fiber loop diagram, stage walkthrough, mental model Q&A, and run instructions.
+- **Verification:**
+  - `node test.js` → `All Day 02 Didact tests passed!`
