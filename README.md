@@ -5,7 +5,7 @@ Daily engineering deep-dives across **50 curated GitHub repositories** (**10 Bas
 Every day at **9:00 AM IST**, the next `pending` project is analyzed (architecture, key modules, code walkthrough, core patterns, and takeaways) and pushed here.
 
 ## Progress
-- **Completed:** 2 / 50
+- **Completed:** 3 / 50
 - **Schedule:** Daily at 9:00 AM IST (`Asia/Kolkata`) — ready for your 9:00 PM IST review
 - **Tracker:** [`projects.json`](./projects.json) | **Report:** [`REPORT.md`](./REPORT.md)
 
@@ -16,7 +16,7 @@ Every day at **9:00 AM IST**, the next `pending` project is analyzed (architectu
 |---:|---|---|---|---|
 | 1 | [jamiebuilds/the-super-tiny-compiler](https://github.com/jamiebuilds/the-super-tiny-compiler) | JavaScript | Tokenizer, parser, AST, codegen | [✅ Done](https://github.com/Srinath64312/day-01-the-super-tiny-compiler) |
 | 2 | [pomber/didact](https://github.com/pomber/didact) | JavaScript | DIY React Fiber & hooks | [✅ Done](https://github.com/Srinath64312/day-02-didact) |
-| 3 | [msiemens/tinydb](https://github.com/msiemens/tinydb) | Python | Pure Python document DB | ⏳ Pending |
+| 3 | [msiemens/tinydb](https://github.com/msiemens/tinydb) | Python | Pure Python document DB | [✅ Done](https://github.com/Srinath64312/day-03-tinydb) |
 | 4 | [jaymody/picoGPT](https://github.com/jaymody/picoGPT) | Python | Minimal GPT-2 in NumPy | ⏳ Pending |
 | 5 | [sql-hkr/tiny8](https://github.com/sql-hkr/tiny8) | Python | 8-bit CPU simulator | ⏳ Pending |
 | 6 | [harsxv/tinystatus](https://github.com/harsxv/tinystatus) | Python | Minimal status page generator | ⏳ Pending |
