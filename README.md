@@ -1,74 +1,82 @@
 # 50 GitHub Projects Deep Dive
 
-Daily engineering deep-dives across **50 curated GitHub repositories** (**10 Basic**, **20 Intermediate**, **20 Advanced**) — spanning AI/agents, compilers, databases, systems programming, cybersecurity, web frameworks, and developer tools.
+Daily engineering deep-dives & AI stack builds — starting with **3 foundational open-source repositories** (Days 1–3) and continuing with all **50 projects from the [50 AI Projects Stack Learning Guide](https://app.notion.com/p/50-AI-Projects-Stack-Learning-Guide-431ea8e1d0ad810391e6d8136c130bc0)** (**10 Beginner**, **15 Intermediate**, **25 Expert**).
 
-Every day at **9:00 AM IST**, the next `pending` project is analyzed (architecture, key modules, code walkthrough, core patterns, and takeaways) and pushed here.
+Every day at **9:00 AM IST**, the next `pending` project is built/analyzed (architecture, runnable code + tests, Mermaid diagram, local Ollama Q&A walkthrough, and key takeaways) and pushed to a dedicated repository.
 
 ## Progress
-- **Completed:** 3 / 50
+- **Completed:** 3 / 53
 - **Schedule:** Daily at 9:00 AM IST (`Asia/Kolkata`) — ready for your 9:00 PM IST review
+- **Source Guide:** [50 AI Projects Stack Learning Guide (Notion)](https://app.notion.com/p/50-AI-Projects-Stack-Learning-Guide-431ea8e1d0ad810391e6d8136c130bc0)
 - **Tracker:** [`projects.json`](./projects.json) | **Report:** [`REPORT.md`](./REPORT.md)
 
 ---
 
-## Basic (Days 1–10)
+## Completed Foundations (Days 1–3)
 | Day | Repository | Language | Focus | Status |
 |---:|---|---|---|---|
 | 1 | [jamiebuilds/the-super-tiny-compiler](https://github.com/jamiebuilds/the-super-tiny-compiler) | JavaScript | Tokenizer, parser, AST, codegen | [✅ Done](https://github.com/Srinath64312/day-01-the-super-tiny-compiler) |
 | 2 | [pomber/didact](https://github.com/pomber/didact) | JavaScript | DIY React Fiber & hooks | [✅ Done](https://github.com/Srinath64312/day-02-didact) |
 | 3 | [msiemens/tinydb](https://github.com/msiemens/tinydb) | Python | Pure Python document DB | [✅ Done](https://github.com/Srinath64312/day-03-tinydb) |
-| 4 | [jaymody/picoGPT](https://github.com/jaymody/picoGPT) | Python | Minimal GPT-2 in NumPy | ⏳ Pending |
-| 5 | [sql-hkr/tiny8](https://github.com/sql-hkr/tiny8) | Python | 8-bit CPU simulator | ⏳ Pending |
-| 6 | [harsxv/tinystatus](https://github.com/harsxv/tinystatus) | Python | Minimal status page generator | ⏳ Pending |
-| 7 | [typicode/lowdb](https://github.com/typicode/lowdb) | TypeScript | Local JSON database | ⏳ Pending |
-| 8 | [kyclark/tiny_python_projects](https://github.com/kyclark/tiny_python_projects) | Python | TDD Python CLI projects | ⏳ Pending |
-| 9 | [orangeduck/BuildYourOwnLisp](https://github.com/orangeduck/BuildYourOwnLisp) | C | Build a Lisp in <1000 lines | ⏳ Pending |
-| 10 | [rougier/numpy-100](https://github.com/rougier/numpy-100) | Python | Vectorized NumPy patterns | ⏳ Pending |
 
-## Intermediate (Days 11–30)
-| Day | Repository | Language | Focus | Status |
+## Beginner AI Stack (Days 4–13 · Notion #1–#10)
+| Day | Project | Tech Needed | Learn From | Status |
 |---:|---|---|---|---|
-| 11 | [cstack/db_tutorial](https://github.com/cstack/db_tutorial) | C | SQLite clone from scratch | ⏳ Pending |
-| 12 | [geektutu/7days-golang](https://github.com/geektutu/7days-golang) | Go | Web, Cache, ORM, RPC in Go | ⏳ Pending |
-| 13 | [ghuntley/how-to-build-a-coding-agent](https://github.com/ghuntley/how-to-build-a-coding-agent) | Go | Coding agent workshop | ⏳ Pending |
-| 14 | [Windy3f3f3f3f/claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) | TypeScript | Coding agent core architecture | ⏳ Pending |
-| 15 | [naklecha/llama3-from-scratch](https://github.com/naklecha/llama3-from-scratch) | Python | Llama 3 from matrix mults | ⏳ Pending |
-| 16 | [skyzh/tiny-llm](https://github.com/skyzh/tiny-llm) | Python | Tiny vLLM + Qwen serving | ⏳ Pending |
-| 17 | [langchain-ai/rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch) | Python | RAG indexing & retrieval | ⏳ Pending |
-| 18 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | Python | Adaptive web scraping | ⏳ Pending |
-| 19 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Python | AI agent browser automation | ⏳ Pending |
-| 20 | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | Go | Git secret scanning | ⏳ Pending |
-| 21 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Go | Credential verification | ⏳ Pending |
-| 22 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | YAML-DSL vulnerability scanner | ⏳ Pending |
-| 23 | [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan) | C | Async TCP port scanner | ⏳ Pending |
-| 24 | [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) | C | DPI circumvention | ⏳ Pending |
-| 25 | [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | C | System info CLI | ⏳ Pending |
-| 26 | [casey/just](https://github.com/casey/just) | Rust | Command runner & parser | ⏳ Pending |
-| 27 | [jdx/mise](https://github.com/jdx/mise) | Rust | Dev env & task runner | ⏳ Pending |
-| 28 | [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) | Go | HTTP pub-sub notifications | ⏳ Pending |
-| 29 | [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) | Go | 2D game engine | ⏳ Pending |
-| 30 | [kitao/pyxel](https://github.com/kitao/pyxel) | Rust | Retro Python game engine | ⏳ Pending |
+| 4 | README auto-generator | Python/Node, GitHub API, LLM API | LLM API basics + GitHub REST docs | ⏳ Pending |
+| 5 | [Webpage summarizer extension](https://www.youtube.com/watch?v=0n809nd4Zu4) | JS, Chrome Extension (MV3), LLM API | freeCodeCamp Chrome Extension course | ⏳ Pending |
+| 6 | Voice memos to tasks | Python, Whisper, LLM JSON output, Notion/Todoist API | Whisper docs + LLM JSON output | ⏳ Pending |
+| 7 | Git commit changelog generator | Python/Node, git CLI/GitPython, LLM, Conventional Commits | Conventional Commits spec + LLM API | ⏳ Pending |
+| 8 | Codebase explainer in plain English | Python, file walking/parsing, LLM, tree-sitter | LLM API + tree-sitter basics | ⏳ Pending |
+| 9 | Unit test generator | Python (pytest) / JS (Jest), AST, LLM | pytest docs + LLM prompting | ⏳ Pending |
+| 10 | Resume optimizer for job descriptions | Python, pypdf, LLM, Streamlit | Streamlit docs + prompt design | ⏳ Pending |
+| 11 | YouTube to blog post converter | youtube-transcript-api, LLM, Markdown | youtube-transcript-api docs + LLM API | ⏳ Pending |
+| 12 | LinkedIn post writer from bullets | LLM prompt templates, Streamlit / Next.js | Prompt templates + Streamlit docs | ⏳ Pending |
+| 13 | Receipt reader and expense tracker | OCR / vision LLM, Pydantic, SQLite, Streamlit | OCR basics + structured extraction | ⏳ Pending |
 
-## Advanced (Days 31–50)
-| Day | Repository | Language | Focus | Status |
+## Intermediate AI Stack (Days 14–28 · Notion #11–#25)
+| Day | Project | Tech Needed | Learn From | Status |
 |---:|---|---|---|---|
-| 31 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) | Rust | Serverless KVM microVMs | ⏳ Pending |
-| 32 | [tokio-rs/tokio](https://github.com/tokio-rs/tokio) | Rust | Async runtime & scheduler | ⏳ Pending |
-| 33 | [qdrant/qdrant](https://github.com/qdrant/qdrant) | Rust | Vector DB & HNSW | ⏳ Pending |
-| 34 | [neondatabase/neon](https://github.com/neondatabase/neon) | Rust | Serverless Postgres storage | ⏳ Pending |
-| 35 | [oxc-project/oxc](https://github.com/oxc-project/oxc) | Rust | High-speed JS toolchain | ⏳ Pending |
-| 36 | [swc-project/swc](https://github.com/swc-project/swc) | Rust | Rust JS/TS compiler | ⏳ Pending |
-| 37 | [RustPython/RustPython](https://github.com/RustPython/RustPython) | Rust | Python interpreter in Rust | ⏳ Pending |
-| 38 | [meta/zstd](https://github.com/meta/zstd) | C | Zstandard compression | ⏳ Pending |
-| 39 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | C | Distributed KV cache | ⏳ Pending |
-| 40 | [libuv/libuv](https://github.com/libuv/libuv) | C | Cross-platform async I/O | ⏳ Pending |
-| 41 | [pgvector/pgvector](https://github.com/pgvector/pgvector) | C | Vector search in Postgres | ⏳ Pending |
-| 42 | [radareorg/radare2](https://github.com/radareorg/radare2) | C | Reverse engineering framework | ⏳ Pending |
-| 43 | [JonathanSalwan/Triton](https://github.com/JonathanSalwan/Triton) | C++ | Dynamic binary analysis | ⏳ Pending |
-| 44 | [triton-lang/triton](https://github.com/triton-lang/triton) | MLIR | GPU kernel compiler | ⏳ Pending |
-| 45 | [nginx/nginx](https://github.com/nginx/nginx) | C | Event-driven HTTP server | ⏳ Pending |
-| 46 | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | Go | Distributed object storage | ⏳ Pending |
-| 47 | [hashicorp/vault](https://github.com/hashicorp/vault) | Go | Secrets & encryption service | ⏳ Pending |
-| 48 | [vitessio/vitess](https://github.com/vitessio/vitess) | Go | MySQL horizontal sharding | ⏳ Pending |
-| 49 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | Workflow & AI automation | ⏳ Pending |
-| 50 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | TypeScript | Terminal AI agent & MCP | ⏳ Pending |
+| 14 | [RAG chatbot over company docs](https://www.freecodecamp.org/news/mastering-rag-from-scratch) | LangChain, ChromaDB/FAISS, embeddings, FastAPI | RAG learning path | ⏳ Pending |
+| 15 | [AI meeting assistant](https://github.com/getstream/vision-agents) | Whisper/Deepgram STT, diarization, LLM, FastAPI | Vision Agents meeting assistant | ⏳ Pending |
+| 16 | Auto-documentation tool | AST/tree-sitter, LLM, Markdown/MkDocs | tree-sitter + MkDocs docs | ⏳ Pending |
+| 17 | [Semantic codebase search](https://www.freecodecamp.org/news/mastering-rag-from-scratch) | tree-sitter chunking, embeddings, ChromaDB/FAISS | RAG learning path + tree-sitter | ⏳ Pending |
+| 18 | [Mock interview bot](https://www.freecodecamp.org/news/learn-langgraph-and-build-conversational-ai-with-python/) | LangChain/LangGraph, FastAPI, optional STT/TTS | LangGraph learning path | ⏳ Pending |
+| 19 | AI code reviewer in terminal | Python CLI (Typer/Click), git diff, LLM | Typer docs + LLM API | ⏳ Pending |
+| 20 | [Local AI assistant with Ollama](https://www.freecodecamp.org/news/how-to-build-your-own-local-ai-agent-with-tool-calling-and-memory/) | Ollama, Python, LangChain | Ollama learning path | ⏳ Pending |
+| 21 | API docs generator from code | FastAPI/OpenAPI, AST parsing, LLM | OpenAPI spec + FastAPI docs | ⏳ Pending |
+| 22 | [Git activity standup bot](https://www.freecodecamp.org/news/how-to-build-and-schedule-local-ai-assistants-for-daily-tasks/) | GitHub API, LLM, webhook, cron/Actions | Scheduled assistants + GitHub API | ⏳ Pending |
+| 23 | Figma to React code converter | Figma REST API, React, Tailwind, vision/code LLM | Figma API docs + React | ⏳ Pending |
+| 24 | Bug finder from error logs | Log parsing, embeddings, LLM, vector DB | RAG learning path | ⏳ Pending |
+| 25 | Reddit to market research tool | Reddit API (PRAW), LLM clustering, Streamlit | PRAW docs + LLM summarization | ⏳ Pending |
+| 26 | Wireframe to working code tool | Vision LLM, React/HTML, Sandpack | Vision LLM APIs + Sandpack | ⏳ Pending |
+| 27 | [Personal Q&A knowledge base](https://www.freecodecamp.org/news/build-a-private-rag-qa-ai-agent-for-your-documents-using-langchain/) | RAG, ChromaDB, Ollama, document loaders | Private RAG on Ollama | ⏳ Pending |
+| 28 | [Multi-agent research writer](https://www.freecodecamp.org/news/how-to-build-your-first-multi-agent-ai-system-in-python-and-langgraph/) | LangGraph, web search API, LLM | LangGraph multi-agent path | ⏳ Pending |
+
+## Expert AI Stack (Days 29–53 · Notion #26–#50)
+| Day | Project | Tech Needed | Learn From | Status |
+|---:|---|---|---|---|
+| 29 | [VS Code AI pair programmer extension](https://code.visualstudio.com/api/extension-guides/language-model) | TypeScript, VS Code Extension & LM API | VS Code extension path | ⏳ Pending |
+| 30 | [Fine-tuned coding model deployment](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide) | Unsloth, LoRA/QLoRA, HF, Ollama/vLLM, Docker | Unsloth guide + deployment article | ⏳ Pending |
+| 31 | ProductHunt gap finder agent | ProductHunt API, LangGraph, embeddings | LangGraph path + ProductHunt API | ⏳ Pending |
+| 32 | [Code-writing and shipping agent](https://www.youtube.com/watch?v=Zy7EXDONlTY) | LangGraph, tool calling, GitHub API, Docker | LangGraph agent path | ⏳ Pending |
+| 33 | Idea to MVP spec generator | LLM structured output (Pydantic), prompt chains | Structured outputs + prompt chaining | ⏳ Pending |
+| 34 | [Prompt injection detector](https://github.com/tldrsec/prompt-injection-defenses) | Python, classifier (DeBERTa), regex, guardrails | Prompt injection defenses + OWASP | ⏳ Pending |
+| 35 | [Sub-second latency voice AI](https://docs.pipecat.ai/pipecat/learn/overview) | Pipecat / LiveKit, WebRTC, streaming STT/LLM/TTS | Voice AI path | ⏳ Pending |
+| 36 | Freelance job application agent | Job-board APIs, LangGraph, LLM, n8n | LangGraph path + n8n docs | ⏳ Pending |
+| 37 | Plain English to DB schema tool | LLM, Postgres/SQL, Pydantic, text-to-SQL | Text-to-SQL + schema design | ⏳ Pending |
+| 38 | Freelancer CRM with AI | Next.js, Supabase (DB + auth), LLM | Supabase + Next.js docs | ⏳ Pending |
+| 39 | [Large codebase semantic search engine](https://youtu.be/mHxLXzYjQRE) | tree-sitter, Qdrant/Chroma, hybrid search, reranking | Advanced RAG path | ⏳ Pending |
+| 40 | [Meeting recordings to action items](https://github.com/getstream/vision-agents) | Whisper, speaker diarization, LLM, FastAPI | Meeting assistant tutorial | ⏳ Pending |
+| 41 | SaaS boilerplate generator | Next.js, Supabase/Auth, Stripe, CLI scaffolding | Stripe + Supabase docs | ⏳ Pending |
+| 42 | Landing page builder from one sentence | LLM, HTML/Tailwind, Vercel deploy API | Prompt-to-UI + Vercel docs | ⏳ Pending |
+| 43 | [RAG pipeline with evals and monitoring](https://langfuse.com/blog/2025-10-28-rag-observability-and-evals) | RAG stack, Ragas, Langfuse | Evals and observability path | ⏳ Pending |
+| 44 | AI wrapper with auth and billing | Next.js/FastAPI, Supabase Auth, Stripe, rate limiting | Stripe + Supabase Auth docs | ⏳ Pending |
+| 45 | Security vulnerability detector and fixer | Semgrep/Bandit, LLM, GitHub API (PRs) | Semgrep docs + OWASP | ⏳ Pending |
+| 46 | [Multi-modal document processor](https://youtu.be/mHxLXzYjQRE) | Vision LLM, PyMuPDF, OCR, ColPali | Production RAG (multimodal) | ⏳ Pending |
+| 47 | API reverse engineer from docs | Scraping, OpenAPI, LLM codegen | OpenAPI spec + scraping basics | ⏳ Pending |
+| 48 | [GitHub issues manager agent](https://www.youtube.com/watch?v=jGg_1h0qzaM) | GitHub API/webhooks, LangGraph, LLM | LangGraph + GitHub webhooks | ⏳ Pending |
+| 49 | AI-powered API load tester | Locust / k6, OpenAPI, LLM scenarios | Locust/k6 docs | ⏳ Pending |
+| 50 | Cross-framework code migration tool | tree-sitter/AST, LLM, test harness | tree-sitter + LLM agents | ⏳ Pending |
+| 51 | [Self-writing and self-testing AI app](https://www.youtube.com/watch?v=Zy7EXDONlTY) | LangGraph, pytest, Docker sandbox, GitHub API | LangGraph agent path | ⏳ Pending |
+| 52 | [Publish a copilot on VS Code marketplace](https://code.visualstudio.com/api/extension-guides/chat) | TypeScript, VS Code Chat/LM API, vsce | VS Code extension path | ⏳ Pending |
+| 53 | [Production LLM app with full observability](https://langfuse.com/guides) | FastAPI, Docker, Postgres, Langfuse/OpenLIT, CI/CD | Observability path | ⏳ Pending |
